@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Adactin POM Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Adactin Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.seleniumpractice.adactin.tests.AdactinBookingTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="userCanBookHotel"/>
+          <include name="userCanLogOutAfterLogin"/>
+        </methods>
+      </class> <!-- com.seleniumpractice.adactin.tests.AdactinBookingTest -->
+    </classes>
+  </test> <!-- Adactin Tests(failed) -->
+</suite> <!-- Failed suite [Adactin POM Suite] -->

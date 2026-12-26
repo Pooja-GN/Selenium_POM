@@ -1,0 +1,8 @@
+com\seleniumpractice\adactin\pages\BookingConfirmationPage.class
+com\seleniumpractice\adactin\tests\AdactinBookingTest.class
+com\seleniumpractice\adactin\pages\BookHotelPage.class
+com\seleniumpractice\adactin\tests\BaseTest.class
+com\seleniumpractice\adactin\pages\LoginPage.class
+com\seleniumpractice\adactin\pages\LogoutPage.class
+com\seleniumpractice\adactin\pages\SelectHotelPage.class
+com\seleniumpractice\adactin\pages\SearchHotelPage.class
